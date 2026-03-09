@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">TDD Portfolio</string>
+    <string name="title_activity_main">TDD Portfolio</string>
+    <string name="package_name">com.trandinhduy.portfolio</string>
+    <string name="custom_url_scheme">com.trandinhduy.portfolio</string>
+</resources>

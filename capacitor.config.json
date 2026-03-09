@@ -1,0 +1,12 @@
+{
+  "appId": "com.trandinhduy.portfolio",
+  "appName": "TDD Portfolio",
+  "webDir": "src",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "allowMixedContent": true,
+    "backgroundColor": "#667eea"
+  }
+}

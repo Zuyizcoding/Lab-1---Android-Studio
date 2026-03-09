@@ -1,0 +1,23 @@
+{
+  "name": "portfolio-android",
+  "version": "1.0.0",
+  "description": "Tran Dinh Duy Portfolio - Android App",
+  "main": "index.html",
+  "scripts": {
+    "sync": "npx cap sync",
+    "android": "npx cap open android",
+    "build-android": "npx cap sync && npx cap open android"
+  },
+  "keywords": [
+    "portfolio",
+    "android",
+    "capacitor"
+  ],
+  "author": "Tran Dinh Duy",
+  "license": "MIT",
+  "dependencies": {
+    "@capacitor/android": "^8.2.0",
+    "@capacitor/cli": "^7.6.0",
+    "@capacitor/core": "^8.2.0"
+  }
+}
